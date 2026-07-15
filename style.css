@@ -751,6 +751,41 @@ h2 {
     margin: 64px 0;
     border: 1px solid #742cff;
 }
+.footer__copyright--container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.footer__logo--container{
+    display: flex;
+    align-items: center;
+}
+.footer__logo--img{
+    width: 32px;
+}
+.footer__logo--text{
+    margin-bottom: 0px;
+    margin-left: 8px;
+    font-size: 20px;
+    font-weight: 900;
+    text-transform: capitalize;
+}
+.copyright__notice{
+    font-size: 16px;
+    font-weight: 500;
+    color: #cbd5e0;
+}
+.social__links--container{
+    display: flex;
+}
+.social__link{
+    margin-right: 16px;
+    padding: 8px;
+    background-color: #f7fafc;
+    color: #1A202C;
+    border-radius: 100%;
+}
 /* ANIMATION SECTION  */
 
 @keyframes moveHorizontalRight{
