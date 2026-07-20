@@ -891,6 +891,9 @@ h2 {
     .first__column--header {
         font-size: 30px;
     }
+    h2{
+        font-size: 30px;
+    }
 
     .three__plan--container{
         display: flex;
