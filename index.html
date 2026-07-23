@@ -6,6 +6,7 @@
     <title>Modern React Templates</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/abd3f96e77.js" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
 </head>
 <body>
 <div id="root">
@@ -26,9 +27,22 @@
                    <li><a href="#" class="nav__link link__hover--effect">Login</a></li>
                    <li><a href="#" class="nav__link nav__link--signup">Sign Up</a></li>
                 </ul>
-                <button class="btn__menu">
+                <button class="btn__menu" onclick="openMenu()">
                     <i class="fas fa-bars menu__bar"></i>
                 </button>
+                <div class="menu__backdrop">
+                    <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <ul class="menu__links">
+                        <li class="menu__list"><a href="#" class="menu__link">About</a></li>
+                        <li class="menu__list"><a href="#" class="menu__link">Blog</a></li>
+                        <li class="menu__list"><a href="#" class="menu__link">Pricing</a></li>
+                        <li class="menu__list"><a href="#" class="menu__link">Contact Us</a></li>
+                        <li class="menu__list"><a href="#" class="menu__link">Login</a></li>
+                        <li class="menu__list"><a href="#" class="menu__link menu__link--signup">Sign Up</a></li>
+                    </ul>
+                </div>
             </div>
         </nav>
         

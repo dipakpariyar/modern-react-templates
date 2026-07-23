@@ -48,6 +48,7 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    
 }
 .two__column--row{
     display: flex;
@@ -87,10 +88,6 @@ nav{
     color: #243E63;
     font-weight: 700;
 }
-/* .nav__link:hover{
-    color: #6415FF;
-    border-bottom: 2px solid #6415FF;
-} */
 .nav__link--signup{
     background-color: #6415FF;
     color: white;
@@ -116,7 +113,6 @@ nav{
     width: 60%;
     display: flex;
     flex-direction: column;
-    /* border: 1px solid red; */
 }
 .first__column--header{
     font-size: 45px;
@@ -132,7 +128,6 @@ nav{
 
 .input__btn{
     width: 28rem;
-    /* text-align: center; */
     border:1px solid rgb(226, 232, 240);
     border-radius: 50px;
     overflow: hidden;
@@ -142,7 +137,6 @@ nav{
     align-items: center;
 }
 input{
-    /* padding-left: 2rem; */
     font-weight: 500;
     padding: 5px 50px 5px 20px;
     border: none;
@@ -160,7 +154,10 @@ input{
     border: none;
     opacity: 0.9;
 }
-.LearnMore__btn:hover{
+.GetStarted__btn:hover{
+    opacity: 1;
+}
+.LearnMore__btn:hover {
     opacity: 1;
 }
 .CustomersLogoStrips{
@@ -183,11 +180,9 @@ input{
 .second__column{
     width: 40%;
     margin-top: 48px;
-    /* border: 1px solid green; */
 }
 .second__column--img{
     width: 100%;
-    /* max-width: 512px; */
 }
 
 /* FEATURES AND SERVICES SECTION  */
@@ -400,8 +395,7 @@ h2 {
     display: flex;
 }
 .plan__list{
-    /* border: 1px solid #a0aec0; */
-    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -425,7 +419,6 @@ h2 {
     display: flex;
     flex-direction: column;
     margin: 32px 0px;
-    /* border: 1px solid blue; */
 }
 .name{
     color: #1A202C;
@@ -453,9 +446,7 @@ h2 {
     padding: 32px;
     border-bottom: 2px solid #CBD5E0;
     border-top: 2px solid #CBD5E0
-    /* border-top-width: 3px;
-    border-bottom-width: 2px;
-    border-color: #e2e8f0; */
+    
 }
 .main__feature{
     font-size: 20px;
@@ -834,6 +825,76 @@ h2 {
     border: none;
     text-align: center;
 }
+.menu__backdrop{
+    position: absolute;
+    background-color: #FFFFFF;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    top: 0;
+    right: 0;
+    /* bottom: 0; */
+    margin: 21px 16px;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    border-width: 1px;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 400ms ease;
+   opacity: 0;
+   visibility: hidden;
+ }
+ .btn__menu--close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    padding: 8px;
+    font-size: 24px;
+    
+ }
+
+ .menu__links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+ }
+
+ .menu__list{
+    padding: 20px 0;
+ }
+ .menu__link{
+    font-size: 18px;
+    color: #1A202C;
+    font-weight: 600;
+    margin: 8px 0;
+    border-radius: 50px;
+ }
+
+ .menu__link--signup{
+    background-color: #6415FF;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+ }
+ .menu--open .menu__backdrop{
+    visibility: visible; 
+    opacity: 1;
+ }
+
+ .menu--open{
+    max-height: 250px;
+    overflow-y:hidden ;
+    
+ }
+ .menu--open .container{
+    opacity: 0.1;
+ }
+ .menu--open .features__container{
+    opacity: 0.1;
+ }
 /* ANIMATION SECTION  */
 
 @keyframes moveHorizontalRight{
